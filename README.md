@@ -3,8 +3,7 @@
 
 # P1
 
-**BLABLA BLA
-et program til at skjule og ekstrahere data i billedere, via stenografi og cryptering.**
+**et program til at skjule og ekstrahere data i billedere, via steganografi og kryptering.**
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -17,7 +16,7 @@ et program til at skjule og ekstrahere data i billedere, via stenografi og crypt
 ## Funktioner
 
 - gemme og ekstrahere data i billeder ved LSB
-- cryptere og decryptere data før det gemmes i billedet
+- kryptere og dekryptere data før det gemmes i billedet
 
 <!--
 ## Screenshots
@@ -37,7 +36,7 @@ pip install -r requirements.txt
 ## Roadmap
 
 - [ ] LSB funktionalitet
-- [ ] cryptering
+- [ ] kryptering
 - [ ] simpel GUI
 - [ ] fancy GUI
 
